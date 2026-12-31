@@ -1,11 +1,11 @@
-{"content":{"format":1,"keys":1,"number":3,"date":"2026-12-31","expires":"2027-06-29",
+{"content":{"format":1,"keys":1,"number":4,"date":"2026-12-31","expires":"2027-06-29",
 "addresses":["https://os-updates.plany.space/latest.json","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/latest.json"],
 "channels":{
 "own":{"version":"0.7.5","from":"0.7.0","share":100,"size":23011399,
 "index_size":76413,"index_sha256":"5ded383e3f2c4c7f254e17996d478475f75d7013a94ef1723293ebfdf40ff453",
 "news":["A new menu when the computer starts: Dinus, Windows and Recovery as things of metal.","Choose with the arrows and Enter. Dinus starts by itself after five seconds.","You see the menu from the second restart on."],
 "addresses":["https://os-updates.plany.space/dinus-0.7.5.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.7.5.release"]},
-"everybody":{"version":"0.7.4","from":"0.7.0","share":100,"size":22687744,
-"index_size":74324,"index_sha256":"ba652bebca49646b86221dabcd9fb0755c172469d3283a0daa40d15452628244",
-"news":["The first note on Home says hello after the update.","The first update that comes through the internet."],
-"addresses":["https://os-updates.plany.space/dinus-0.7.4.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.7.4.release"]}}},"signatures":[{"key":"f0118b1dfc2b8eeb7f98e89e6b7e8187e2a4117811ec0fb8b6f650e1e56f06d4","signature":"c0ec00762b9edf47ffa66fe36e10375486dc3fcbeb2b98d289a6cfd9637d1d8bfa9a34b7e5cce183c5b24618c3891b9f4cf33270e5248094689ed613c56c7a07"}]}
+"everybody":{"version":"0.7.5","from":"0.7.0","share":100,"size":23011399,
+"index_size":76413,"index_sha256":"5ded383e3f2c4c7f254e17996d478475f75d7013a94ef1723293ebfdf40ff453",
+"news":["A new menu when the computer starts: Dinus, Windows and Recovery as things of metal.","Choose with the arrows and Enter. Dinus starts by itself after five seconds.","You see the menu from the second restart on."],
+"addresses":["https://os-updates.plany.space/dinus-0.7.5.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.7.5.release"]}}},"signatures":[{"key":"f0118b1dfc2b8eeb7f98e89e6b7e8187e2a4117811ec0fb8b6f650e1e56f06d4","signature":"096bf14160fcbf1d1a0fcb5aa967868179f9c0ec507d7fa97f1bb6493844bdc373e220a73d2235ed3059158d9a76684a5af916a6a1eff518269da0b36b4a0f0f"}]}
