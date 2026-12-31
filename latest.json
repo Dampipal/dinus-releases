@@ -1,0 +1,7 @@
+{"content":{"format":1,"keys":1,"number":1,"date":"2026-12-31","expires":"2027-06-29",
+"addresses":["https://os-updates.plany.space/latest.json","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/latest.json"],
+"channels":{
+"own":{"version":"0.7.4","from":"0.7.0","share":100,"size":22687744,
+"index_size":74324,"index_sha256":"ba652bebca49646b86221dabcd9fb0755c172469d3283a0daa40d15452628244",
+"news":["The first note on Home says hello after the update.","The first update that comes through the internet."],
+"addresses":["https://os-updates.plany.space/dinus-0.7.4.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.7.4.release"]}}},"signatures":[{"key":"f0118b1dfc2b8eeb7f98e89e6b7e8187e2a4117811ec0fb8b6f650e1e56f06d4","signature":"3884fd02a777cd8819120d48ddd4645cbc50e4ed02161a00e60a5eeeb057f670daab05e870d766e4192f72e3e3e502d984bca8eb7f26aa3cb2e38ff875b89d0e"}]}
