@@ -1,0 +1,5 @@
+# Where computers look for updates. Several lines of a kind: the best one first.
+latest https://os-updates.plany.space/latest.json
+latest https://raw.githubusercontent.com/Dampipal/dinus-releases/main/latest.json
+file https://os-updates.plany.space/dinus-{version}.release
+file https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-{version}.release
