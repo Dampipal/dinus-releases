@@ -1,11 +1,11 @@
-{"content":{"format":1,"keys":1,"number":7,"date":"2027-01-01","expires":"2027-06-30",
+{"content":{"format":1,"keys":1,"number":8,"date":"2027-01-01","expires":"2027-06-30",
 "addresses":["https://os-updates.plany.space/latest.json","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/latest.json"],
 "channels":{
 "own":{"version":"0.9.0","from":"0.7.0","share":100,"size":25013678,
 "index_size":83014,"index_sha256":"750d369fe529f87e9d10515093b00b83285937d7d287ad3689897ef5f3064ccc",
 "news":["The Terminal runs programs for Linux on a real screen, with colors, mouse and history.","Developer tools in Get Apps: Bash, Zsh, Git, SSH, Vim, curl and more with one click.","Programs for Linux can offer pages on localhost, for other programs for Linux.","Ctrl+C, Ctrl+Z and jobs in the background work as on Linux.","Get Apps installs programs of up to 512 MB.","Rights and links of files in the home of programs for Linux stay after a restart."],
 "addresses":["https://os-updates.plany.space/dinus-0.9.0.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.9.0.release"]},
-"everybody":{"version":"0.8.0","from":"0.7.0","share":100,"size":24329389,
-"index_size":80587,"index_sha256":"0a4ee563bfec44a821aa73693c11c3d3aaf18d0abf9e45858227563477c0b065",
-"news":["USB keyboards, mice and sticks work, plugged in at any time.","Files shows USB sticks. Press the eject sign before you pull one out.","Sticks with FAT32 and exFAT can be read and written, those with NTFS only read.","Internet by cable, with network chips by Realtek.","Touchpads by Synaptics: two fingers scroll, and three open Home if the touchpad can count them.","The keys for the brightness work where the laptop allows it."],
-"addresses":["https://os-updates.plany.space/dinus-0.8.0.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.8.0.release"]}}},"signatures":[{"key":"f0118b1dfc2b8eeb7f98e89e6b7e8187e2a4117811ec0fb8b6f650e1e56f06d4","signature":"d2c824584f2051e269f5ff7c91e4d3d26190f1012d9ef8ef8113a24525d0b6cb6098bc7fbc0e135d5ca075b36b97988fa6a7a41c407bb305078052e5102c0f03"}]}
+"everybody":{"version":"0.9.0","from":"0.7.0","share":100,"size":25013678,
+"index_size":83014,"index_sha256":"750d369fe529f87e9d10515093b00b83285937d7d287ad3689897ef5f3064ccc",
+"news":["The Terminal runs programs for Linux on a real screen, with colors, mouse and history.","Developer tools in Get Apps: Bash, Zsh, Git, SSH, Vim, curl and more with one click.","Programs for Linux can offer pages on localhost, for other programs for Linux.","Ctrl+C, Ctrl+Z and jobs in the background work as on Linux.","Get Apps installs programs of up to 512 MB.","Rights and links of files in the home of programs for Linux stay after a restart."],
+"addresses":["https://os-updates.plany.space/dinus-0.9.0.release","https://raw.githubusercontent.com/Dampipal/dinus-releases/main/dinus-0.9.0.release"]}}},"signatures":[{"key":"f0118b1dfc2b8eeb7f98e89e6b7e8187e2a4117811ec0fb8b6f650e1e56f06d4","signature":"415d02360e1458b180fe59be379b3d7b07ee80795dec8c55446ad6e42c95ccad1860508a1f69f01a18f664aecdc02e0a9147fca7cc120b2460df76b0e0b18909"}]}
